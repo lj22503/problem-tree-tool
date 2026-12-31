@@ -14,6 +14,14 @@
     {
       "src": "vercel_app/scenario_reports.json",
       "use": "@vercel/static"
+    },
+    {
+      "src": "vercel_app/robots.txt",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "vercel_app/sitemap.xml",
+      "use": "@vercel/static"
     }
   ],
   "routes": [
@@ -22,11 +30,23 @@
       "dest": "vercel_app/scenario_reports.json"
     },
     {
+      "src": "/robots.txt",
+      "dest": "vercel_app/robots.txt"
+    },
+    {
+      "src": "/sitemap.xml",
+      "dest": "vercel_app/sitemap.xml"
+    },
+    {
       "src": "/api/(.*)",
       "dest": "vercel_app/api/index.py"
     },
     {
-      "src": "/(.*)",
+      "src": "/",
+      "dest": "vercel_app/index.html"
+    },
+    {
+      "src": "/index.html",
       "dest": "vercel_app/index.html"
     }
   ],
